@@ -1,9 +1,9 @@
 {
  "game": "boar-knight",
- "latest_version": "15.0.7",
- "version_code": 62,
+ "latest_version": "15.0.8",
+ "version_code": 63,
  "min_shell": 52,
- "notes": "v15.0.7：原皮配色统一以空手站立面向玩家为准，走跑攻击冲撞摔跤不再变深。",
+ "notes": "v15.0.8：武器帧审计修复，删坏帧重生（武器缺失/变形/大小乱的行），角色大小按空手基准对齐。",
  "packs": [
   {
    "id": "v150a",
@@ -562,6 +562,19 @@
      "path": "packs/v157-0b3175c83edc338d.part001.bin",
      "sha256": "87e2c1ac5242726afcaa1e4984584e5152716bf1362c1132acbf227635bbae97",
      "size": 3470,
+     "codec": "gzip-chunk"
+    }
+   ]
+  },
+  {
+   "id": "v158",
+   "sha256": "556d68606b04c20ea51e75b04856804dd52024c0b8bb05bfbbece059d55ed25c",
+   "size": 343492,
+   "parts": [
+    {
+     "path": "packs/v158-556d68606b04c20e.part000.bin",
+     "sha256": "2d9e72a24b779df337ecfff0e17892c6ff358de2f915650f4c15947c513b7967",
+     "size": 328568,
      "codec": "gzip-chunk"
     }
    ]
