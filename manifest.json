@@ -1,9 +1,9 @@
 {
  "game": "boar-knight",
- "latest_version": "15.0.13",
- "version_code": 68,
+ "latest_version": "15.0.14",
+ "version_code": 69,
  "min_shell": 52,
- "notes": "v15.0.13：武器坏帧修复批6，整行重生19行（弓变白杆/背武器露整面垂脚边/双头/只有矛头等），真机未验",
+ "notes": "v15.0.14：武器坏帧修复批7，整行重生2行6帧（钉头锤投掷锤头消失/双锤头），真机未验",
  "packs": [
   {
    "id": "v150a",
@@ -568,49 +568,49 @@
   },
   {
    "id": "wfix",
-   "sha256": "b24024bb2fe1e2e043479caa37c248bdf7060258fdfe9ffc919fcc37d068ef6d",
-   "size": 3192516,
+   "sha256": "3781a3f2bdd6e0cfa9849bdf864875a65fef5af596af9496db9750d02b392831",
+   "size": 3247228,
    "parts": [
     {
-     "path": "packs/wfix-b24024bb2fe1e2e0.part000.bin",
-     "sha256": "daba5095bd5a3acc04be00842b06415b1fbd834336782eebbde220c73774fd3d",
-     "size": 518829,
+     "path": "packs/wfix-3781a3f2bdd6e0cf.part000.bin",
+     "sha256": "64c1348c469d5b1cd072b092e5a1309bc8af911d09e0178d091643f0a159a714",
+     "size": 518830,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/wfix-b24024bb2fe1e2e0.part001.bin",
+     "path": "packs/wfix-3781a3f2bdd6e0cf.part001.bin",
      "sha256": "649d96808304699e1f4037275629c0bb10247ab58f64f178d1f330d5e3dedcbe",
      "size": 520313,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/wfix-b24024bb2fe1e2e0.part002.bin",
+     "path": "packs/wfix-3781a3f2bdd6e0cf.part002.bin",
      "sha256": "66a950dc88e1dc783f9af084a510cd7e2c2b52328a3a0c2a02d1bba38445c2c8",
      "size": 518216,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/wfix-b24024bb2fe1e2e0.part003.bin",
+     "path": "packs/wfix-3781a3f2bdd6e0cf.part003.bin",
      "sha256": "1ee8bb397fd9ada46d57dc6d70159191c864f1ef6f58c0af1afd76d25f1096e4",
      "size": 518702,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/wfix-b24024bb2fe1e2e0.part004.bin",
+     "path": "packs/wfix-3781a3f2bdd6e0cf.part004.bin",
      "sha256": "b13ad3ea752ce09ae4243792e958d369f10a8ca481812c859794780975921fa5",
      "size": 519407,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/wfix-b24024bb2fe1e2e0.part005.bin",
-     "sha256": "4651073b76e197492b075a795e382a77fe6ef882aea4e445fea36d3634b8eff2",
-     "size": 433952,
+     "path": "packs/wfix-3781a3f2bdd6e0cf.part005.bin",
+     "sha256": "9a1901f822778a01b45dfa8c6ef9611b9af755ae53b2be3d61aa51f8a18acf38",
+     "size": 467552,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/wfix-b24024bb2fe1e2e0.part006.bin",
-     "sha256": "1e53a0daea84e8d2906090c3b0e065e05461716be00d88111acd2cba311f59dc",
-     "size": 14775,
+     "path": "packs/wfix-3781a3f2bdd6e0cf.part006.bin",
+     "sha256": "1d0dff84a095127cc55454def1a88aedf7428d0608f58be7fac6a19f9d4dbdb8",
+     "size": 33226,
      "codec": "gzip-chunk"
     }
    ]
