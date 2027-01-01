@@ -1,9 +1,9 @@
 {
  "game": "boar-knight",
- "latest_version": "15.0.3",
- "version_code": 58,
+ "latest_version": "15.0.4",
+ "version_code": 59,
  "min_shell": 52,
- "notes": "v15.0.3：单独拿武器四面大小校准，9种武器转向不再忽大忽小（弓箭原本合格未动）。",
+ "notes": "v15.0.4：拿任何武器待机走跑大小统一以空手为准，换武器不再忽大忽小。",
  "packs": [
   {
    "id": "v150a",
@@ -549,241 +549,241 @@
   },
   {
    "id": "core",
-   "sha256": "c2ce556d22fa776e83c2ca6aa6e31e035a7c0dcf1631cbaab9fbfe9195d34d13",
-   "size": 19969040,
+   "sha256": "057685ab886745e2d747ef889344b5419794bd46e70cf33a2a68ee3ed284387d",
+   "size": 19969072,
    "parts": [
     {
-     "path": "packs/core-c2ce556d22fa776e.part000.bin",
-     "sha256": "bbb58d78d0b0b8fa53125256cd067bebe4116206aefe8d1fe9b1f6d2c346a94c",
-     "size": 515850,
+     "path": "packs/core-057685ab886745e2.part000.bin",
+     "sha256": "3977a465530d8928eac168a02378b6793c88754b32cb04fe05d10075dee3f447",
+     "size": 515848,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part001.bin",
+     "path": "packs/core-057685ab886745e2.part001.bin",
      "sha256": "abb1c807c58cfd2e9e32d4146f4bad10da12b2cc3047934c7628d99cd7a1740f",
      "size": 521864,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part002.bin",
+     "path": "packs/core-057685ab886745e2.part002.bin",
      "sha256": "ecab6ae88556d7b0504a6059e66a180df3b528c97ff7b17fc5bece828d498ded",
      "size": 522357,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part003.bin",
+     "path": "packs/core-057685ab886745e2.part003.bin",
      "sha256": "5d5dc7a8a1d2f7eef8e16349423141788d2e9048d8804bf6273c5fc32882fd0d",
      "size": 523268,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part004.bin",
+     "path": "packs/core-057685ab886745e2.part004.bin",
      "sha256": "af77333623c9fce746b4eab801e62c9289f1c0d3ea3cf704f8e439abe295bad2",
      "size": 521492,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part005.bin",
+     "path": "packs/core-057685ab886745e2.part005.bin",
      "sha256": "0059b29dc8b79521164db8f77db78190d1d1dd4e06ae28ea70e9f45393c04151",
      "size": 518233,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part006.bin",
+     "path": "packs/core-057685ab886745e2.part006.bin",
      "sha256": "49b2943eeb3303cb11e95a353fbd7dafa662c0ebcadd2bd8e92ed7f029f25a03",
      "size": 518178,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part007.bin",
+     "path": "packs/core-057685ab886745e2.part007.bin",
      "sha256": "63b77117df21919f6b01d2b17fa13f71514c756541d909c53536677ed865e033",
      "size": 517700,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part008.bin",
+     "path": "packs/core-057685ab886745e2.part008.bin",
      "sha256": "6ee9d3e41cbb0d723aa12ef4a74cdfbf05ac885cb043117f1fd3a102b041d100",
      "size": 517809,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part009.bin",
+     "path": "packs/core-057685ab886745e2.part009.bin",
      "sha256": "882a579ae464546b5c76ad4385a387ea9a3bc8dbf7493abd82e77890983474e9",
      "size": 519011,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part010.bin",
+     "path": "packs/core-057685ab886745e2.part010.bin",
      "sha256": "37ebe89b2b8ef90bbf9563fe6c4c4a348743f0ed90761d7ed784b32aa0e4a489",
      "size": 518408,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part011.bin",
+     "path": "packs/core-057685ab886745e2.part011.bin",
      "sha256": "3296eec86e24bdf2b764f0d1d68acb04711bb53dbaded0dfa9db38981905f4e3",
      "size": 516849,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part012.bin",
+     "path": "packs/core-057685ab886745e2.part012.bin",
      "sha256": "8a32d1c5e932e91ca253d8d866cc0f02f677efdcaa333a82c646a30a1c702fdb",
      "size": 517000,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part013.bin",
+     "path": "packs/core-057685ab886745e2.part013.bin",
      "sha256": "a6ddcc67de82d6ed92f5cb1c70679b727eaf70debd2c29584e919d7c10d214d2",
      "size": 518623,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part014.bin",
+     "path": "packs/core-057685ab886745e2.part014.bin",
      "sha256": "dc5bc3f664a35ce5f1d3918a3ffff110d598a43a01a702e4977d642dbb1341cf",
      "size": 517644,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part015.bin",
+     "path": "packs/core-057685ab886745e2.part015.bin",
      "sha256": "85509abea16689c9871e84e5b3ea40be2a1cd253b5cd5fc788ecb48fd1139055",
      "size": 518498,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part016.bin",
+     "path": "packs/core-057685ab886745e2.part016.bin",
      "sha256": "6d3bf73bde88fe69e86a47b3b68003df8bcffca403b05247085912411a5924e0",
      "size": 519255,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part017.bin",
+     "path": "packs/core-057685ab886745e2.part017.bin",
      "sha256": "516bb0b030a7e97986417e871e517ba4ce2da8b3520aa3e1aab4fe0126fb79bc",
      "size": 517536,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part018.bin",
+     "path": "packs/core-057685ab886745e2.part018.bin",
      "sha256": "fc763451e9c2d5c4785d4aed0a705e60834ca49a924002144a5b0c3869e3f600",
      "size": 517467,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part019.bin",
+     "path": "packs/core-057685ab886745e2.part019.bin",
      "sha256": "6105de7ee8f5db1d46d877670f9958fbcc3c59b7bafa15ecfda0befabfd5fb5c",
      "size": 516376,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part020.bin",
+     "path": "packs/core-057685ab886745e2.part020.bin",
      "sha256": "08ae1f4a19d28679b55dbd015b50f55b98a93150ca7e46000adcc4e01db65c0f",
      "size": 516174,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part021.bin",
+     "path": "packs/core-057685ab886745e2.part021.bin",
      "sha256": "fb567ec8faf3c52b8030cb773157644971df4b204533b620861ee9d6cb60b2d1",
      "size": 521773,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part022.bin",
+     "path": "packs/core-057685ab886745e2.part022.bin",
      "sha256": "051f9588b06bf0cd462da6ec2a132ee13bda108838554edba6b806c8b9b326dc",
      "size": 521285,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part023.bin",
+     "path": "packs/core-057685ab886745e2.part023.bin",
      "sha256": "ef902d3d0abc0c303b6f6da0a6fe3a58acc919d591313f6b1e5f27cb90cce2f7",
      "size": 519104,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part024.bin",
+     "path": "packs/core-057685ab886745e2.part024.bin",
      "sha256": "3576c03a9083204b61f7ac5b832ece54b28b666cba258311b98da9608628c49f",
      "size": 523084,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part025.bin",
+     "path": "packs/core-057685ab886745e2.part025.bin",
      "sha256": "6a4f0b9fe9485c37e24a2de8624746400f1e4505912e36248cab5a9848d2ccd1",
      "size": 522867,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part026.bin",
+     "path": "packs/core-057685ab886745e2.part026.bin",
      "sha256": "18150151c824a9b8f5075c2eb25053720007efa82ef69513a1772b5f7a62130d",
      "size": 518796,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part027.bin",
+     "path": "packs/core-057685ab886745e2.part027.bin",
      "sha256": "e88322cde7179c9d1bcfcb59586a0c446230c09ec5abe96d942e6749d8fb6d1e",
      "size": 517218,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part028.bin",
+     "path": "packs/core-057685ab886745e2.part028.bin",
      "sha256": "001a546339c121211f17baf0303c619c5c40b0230f5ae024ed9f40bdedf06367",
      "size": 524255,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part029.bin",
+     "path": "packs/core-057685ab886745e2.part029.bin",
      "sha256": "5b731d89b354c4fa8000366856e1261050f0cb672bc2b2eb66adaca5283d1960",
      "size": 524408,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part030.bin",
+     "path": "packs/core-057685ab886745e2.part030.bin",
      "sha256": "ecaceef953d3f69f4df676a394ae19846b603fc09bdaaad8753692da2b69d47b",
      "size": 524256,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part031.bin",
+     "path": "packs/core-057685ab886745e2.part031.bin",
      "sha256": "9787fd1f8d08ba3b497f1bc24854f80d455e4d4431dde8f938145282910b8af5",
      "size": 524432,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part032.bin",
+     "path": "packs/core-057685ab886745e2.part032.bin",
      "sha256": "3f0e8b0450532359bfa2df42b550df056e1190b185b6dd0d083f47211eef797c",
      "size": 524466,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part033.bin",
+     "path": "packs/core-057685ab886745e2.part033.bin",
      "sha256": "5f4376b6c18d2b5a0dccf5bcf1350c2c629c1e6d7e9756d29e9fdca86fb6868c",
      "size": 524206,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part034.bin",
+     "path": "packs/core-057685ab886745e2.part034.bin",
      "sha256": "2f6d27e9c70202ec4e8597aeb6491482aabf11e1a12f1403d1dd925f52e25563",
      "size": 415179,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part035.bin",
+     "path": "packs/core-057685ab886745e2.part035.bin",
      "sha256": "4709ff00e8bab4223c0fab304d47eba9768bb1f6340c9d66381ed85ed3d39f17",
      "size": 95793,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part036.bin",
+     "path": "packs/core-057685ab886745e2.part036.bin",
      "sha256": "a30146c36279222e584290c108c0387c6d9726664e038a7891f858e239da66ae",
      "size": 254677,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part037.bin",
-     "sha256": "9feb2c4b8d0cd930e455c81c8262d5001e28d689f7b57e893cc8d2f3aa485512",
-     "size": 439585,
+     "path": "packs/core-057685ab886745e2.part037.bin",
+     "sha256": "8b8e9e35fef3c941f274e0e01b5244125fcd6cd2296ce0ede00b7439cd9257c0",
+     "size": 439680,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c2ce556d22fa776e.part038.bin",
-     "sha256": "acb93bb409142a788abf6b320ecc023372617742ca873a6926c48a4b335e06fa",
-     "size": 14291,
+     "path": "packs/core-057685ab886745e2.part038.bin",
+     "sha256": "2eb0cccc4290aeca26d2bc1c15018a3b9f80248c92a93f4fecfe0189b23c6d3d",
+     "size": 14293,
      "codec": "gzip-chunk"
     }
    ]
