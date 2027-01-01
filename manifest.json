@@ -1,9 +1,9 @@
 {
  "game": "boar-knight",
- "latest_version": "15.0.11",
- "version_code": 66,
+ "latest_version": "15.0.12",
+ "version_code": 67,
  "min_shell": 52,
- "notes": "v15.0.11：武器坏帧修复批3，整行重生19行60帧（背武器垂脚边/露整面、武器缩短缩小、弓变白杆、漂浮碎片等），真机未验",
+ "notes": "v15.0.12：武器坏帧修复批5，整行重生18行70帧（武器消失/重复/漂浮碎片/弓变白杆等严重帧），真机未验",
  "packs": [
   {
    "id": "v150a",
@@ -568,31 +568,43 @@
   },
   {
    "id": "wfix",
-   "sha256": "f2684e8295626bd77b68cbecdb199a87cdace2a5131b0163bf29f9d5857f08a8",
-   "size": 2043892,
+   "sha256": "8d3eda3117f8ff5d1880482560fbf72702694a3fddaf8df4b29002f0971726b7",
+   "size": 2633984,
    "parts": [
     {
-     "path": "packs/wfix-f2684e8295626bd7.part000.bin",
-     "sha256": "ea709ff983c4238e53b42774f3f69bda78c8b8e260911e6413b56e61e5be0980",
-     "size": 519411,
+     "path": "packs/wfix-8d3eda3117f8ff5d.part000.bin",
+     "sha256": "0615a7650a6301e01644ef7800d21c7fb97e2776a5ec50e50c847bd462396ac9",
+     "size": 518927,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/wfix-f2684e8295626bd7.part001.bin",
-     "sha256": "55783318b2ac463c979da2efebf5f2fde223f5be7dc70522cf588704b5cc18da",
-     "size": 518566,
+     "path": "packs/wfix-8d3eda3117f8ff5d.part001.bin",
+     "sha256": "03f2eb5d6e7372a94e560d8a1055f9b5fd9a4e46ae20652c11a1bbfd34c2fb1a",
+     "size": 520021,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/wfix-f2684e8295626bd7.part002.bin",
-     "sha256": "362eb9ff6d80f5a42eea304148c5a0302bface268f40ea750cb006af2d2bbdaf",
-     "size": 519357,
+     "path": "packs/wfix-8d3eda3117f8ff5d.part002.bin",
+     "sha256": "f475dc43901e14e660bbd0a5fb4c1d052fe9144e11cb11b06ff5f3111a074542",
+     "size": 517669,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/wfix-f2684e8295626bd7.part003.bin",
-     "sha256": "018808aa4a285b4723e88052d11e905e1d54a36f7a2125def5961ede8cbfd0c6",
-     "size": 391005,
+     "path": "packs/wfix-8d3eda3117f8ff5d.part003.bin",
+     "sha256": "d7ecaf24cc6b7bd52b8f7c83ebd944b27fcf03962d1a20795aee130e6587af3e",
+     "size": 519355,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wfix-8d3eda3117f8ff5d.part004.bin",
+     "sha256": "5b33a91223507b77a599c0933c9f04dc29594901a486735b2b46d584667b3237",
+     "size": 429729,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wfix-8d3eda3117f8ff5d.part005.bin",
+     "sha256": "f453517f7c15fa0e4d34fc4323e375d7efbfb0c2dcba5adc7fc5dcaa87f65b6f",
+     "size": 3611,
      "codec": "gzip-chunk"
     }
    ]
