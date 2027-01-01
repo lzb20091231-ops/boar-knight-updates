@@ -1,9 +1,9 @@
 {
  "game": "boar-knight",
- "latest_version": "15.0.9",
- "version_code": 64,
+ "latest_version": "15.0.10",
+ "version_code": 65,
  "min_shell": 52,
- "notes": "v15.0.9：武器坏帧修复批1，整行重生20行（武器缺失/弓弦变粗白杆/大小跳变），角色大小按空手基准对齐。",
+ "notes": "v15.0.10：武器坏帧修复批2，整行重生21行60帧（背武器垂脚边/露整面、武器大小跳变、弓弦粗白杆等），真机未验",
  "packs": [
   {
    "id": "v150a",
@@ -568,19 +568,25 @@
   },
   {
    "id": "wfix",
-   "sha256": "9b680d260f66d57155bd7e36efdf483f492918e0325a1ba55ad9438f2c776539",
-   "size": 1027076,
+   "sha256": "40c6652286cbb79d525830b2093fcd0e576ba2f3338bd36f8a39172884c0b45d",
+   "size": 1552540,
    "parts": [
     {
-     "path": "packs/wfix-9b680d260f66d571.part000.bin",
-     "sha256": "76df7e08de91df58baee2c00c25dc06a629ac507677c8ed15c733f4930c2863a",
-     "size": 519041,
+     "path": "packs/wfix-40c6652286cbb79d.part000.bin",
+     "sha256": "8218c562623b110b63e98844909659a633d86dbdafb7483c13629b8fc3a39214",
+     "size": 519348,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/wfix-9b680d260f66d571.part001.bin",
-     "sha256": "0e474436f0881dddb7bc982d24a3a610b0264d92ac331540be0b759fc65239c4",
-     "size": 461909,
+     "path": "packs/wfix-40c6652286cbb79d.part001.bin",
+     "sha256": "9ca4b145896003118082968d4022fcb3630737177a1b9e26dab256b699194a52",
+     "size": 518588,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wfix-40c6652286cbb79d.part002.bin",
+     "sha256": "b01b5ff5a6bfbeff73ef28424ae86ea72369efe0f3c3b2c2a6df24fff8996d1a",
+     "size": 443601,
      "codec": "gzip-chunk"
     }
    ]
