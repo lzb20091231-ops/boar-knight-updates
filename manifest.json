@@ -1,9 +1,9 @@
 {
  "game": "boar-knight",
- "latest_version": "15.0.14",
- "version_code": 69,
+ "latest_version": "15.0.15",
+ "version_code": 70,
  "min_shell": 52,
- "notes": "v15.0.14：武器坏帧修复批7，整行重生2行6帧（钉头锤投掷锤头消失/双锤头），真机未验",
+ "notes": "v15.0.15：武器配色全量统一以地面武器为准（8040帧）；地面/投掷武器大小与手持一致。下载约55MB，建议白天更新。",
  "packs": [
   {
    "id": "v150a",
@@ -548,310 +548,916 @@
    ]
   },
   {
-   "id": "v157",
-   "sha256": "0b3175c83edc338d8def4a895cfe5831b7cd9764148a431cc73611965e421f08",
-   "size": 534076,
+   "id": "wbig1",
+   "sha256": "233bc3a84c01f8a69029034d9336dd16627cd68984a9ab54a4bbd0276b49b590",
+   "size": 27175620,
    "parts": [
     {
-     "path": "packs/v157-0b3175c83edc338d.part000.bin",
-     "sha256": "2c38f5351d16ed08aa3148b521e256d0190bbd79d00987d41fec87a5086bac37",
-     "size": 496254,
+     "path": "packs/wbig1-233bc3a84c01f8a6.part000.bin",
+     "sha256": "db1cc770189c158156ca02be1c8788b6dde0db4d0bc30c5d2c34447899967d3e",
+     "size": 513631,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/v157-0b3175c83edc338d.part001.bin",
-     "sha256": "87e2c1ac5242726afcaa1e4984584e5152716bf1362c1132acbf227635bbae97",
-     "size": 3470,
+     "path": "packs/wbig1-233bc3a84c01f8a6.part001.bin",
+     "sha256": "16c6d34002c96df606524b0965df3c4b2d95affbfde0fd488d3c4e3b0bbf7aae",
+     "size": 512519,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part002.bin",
+     "sha256": "f833d372a0d7c68a6165a704b0a3f9065e29ac301fc6ae43e83673371cb3b48a",
+     "size": 513143,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part003.bin",
+     "sha256": "db361de64ac95c28bf6ba3a931f43647afdeecdc78fbd7398d0378b7d1f3a57d",
+     "size": 513800,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part004.bin",
+     "sha256": "2fbf7a999e3d79a648b4a9997849306340c9e59da1a445f4e5bd960d1bb158da",
+     "size": 512709,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part005.bin",
+     "sha256": "42a61c595537867c47f26c40230fa3df7057b0cd97300143e376220803c471cb",
+     "size": 515465,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part006.bin",
+     "sha256": "ff6b5cda0cb5c95fa0c986caddc93e499e571184aef189a63c5c022597b9c861",
+     "size": 518344,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part007.bin",
+     "sha256": "1f50b884ec1289e535c577fcb1707106f3e67f394521c4cd173feeab1709feeb",
+     "size": 518328,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part008.bin",
+     "sha256": "c41cd341f7728f957cee1962af55b99fd5e2d96765dc225b2ee870c57eba7f5b",
+     "size": 517540,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part009.bin",
+     "sha256": "ef13bcc5c0b0d5630fff9084b3e0ce4be6732ae03cbe612963783ea0713529f8",
+     "size": 518209,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part010.bin",
+     "sha256": "0e3ddbb935ef63a786598aa7a85a42ea05d87942c87559e4f0ada8f3d3134288",
+     "size": 518260,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part011.bin",
+     "sha256": "acabcb50d113d746cddb563b6e5eb64f826774bc8a135a7f40f2f3f7628724fd",
+     "size": 518275,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part012.bin",
+     "sha256": "5ca7212bc83160be7e0dd2286652ad6e97edf6d635b9aadfec900178e1356713",
+     "size": 518495,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part013.bin",
+     "sha256": "8862c9004ffb0023d3c34f76264c7669a6e661392d184fc9a01975cf4d50aba7",
+     "size": 518631,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part014.bin",
+     "sha256": "6d8bac18b4bb81ba591c06ccff60f5f6f3b640ec4bd97708a5966b5761c07861",
+     "size": 518457,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part015.bin",
+     "sha256": "52511ac9fc0cf3a28cae6b55bbc46d05c42733fe095b845cbef78f2b006be98c",
+     "size": 519156,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part016.bin",
+     "sha256": "c6acdb116d6a3ebc63a62a16e38fb06190928931404e1ca2fb7155571e4a93a2",
+     "size": 517853,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part017.bin",
+     "sha256": "cf76763cc665c1a97da9d1a8e04e257d048b69a291f9d0a8ee3b4c77f48483ec",
+     "size": 516285,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part018.bin",
+     "sha256": "80919d37cf359e5e8f64bed4ba041e2008c33b00c7ef54015a4a50544587bd83",
+     "size": 515572,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part019.bin",
+     "sha256": "b2ed1561a55105755ccd990f29941b73b4a792b14460308492163370c6ad88c8",
+     "size": 515781,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part020.bin",
+     "sha256": "111abc1bfcd3391c4961a0b3f0f64ea1bdbff7692f0c067a7983d531126c2122",
+     "size": 515143,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part021.bin",
+     "sha256": "6fc269efed9d7d41411a27e9371c7cd06bacebf92c287194e3c97538af0ddd33",
+     "size": 516735,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part022.bin",
+     "sha256": "f3f4266de22d79802811fbe56d7a687e190996ed2bb272589843209f23b3600f",
+     "size": 515681,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part023.bin",
+     "sha256": "5eac693c210b89ad6f0643520ff2f816456975dea5e286f136d62c12d6ef8136",
+     "size": 517003,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part024.bin",
+     "sha256": "9b7cba272908701b15835701599871fa7186b09fd4b9bf6a86eb8704732e1ad2",
+     "size": 517578,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part025.bin",
+     "sha256": "bed2b2efaa377d933758d31714381e9688bf2fc9fa724dae671d899b3cee51bf",
+     "size": 517352,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part026.bin",
+     "sha256": "75285c132915828830f89198763630ab5a5ca1c927d40d9c4c6f2db87ee80d40",
+     "size": 517643,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part027.bin",
+     "sha256": "3b282632df739e1ab458a187f71ad135288289f63a65e81150d16d08b78b7aff",
+     "size": 518162,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part028.bin",
+     "sha256": "d117aac216a89aa0ac23ea1958339486964d5ba3eaf145b12fce30b5edccd60d",
+     "size": 517301,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part029.bin",
+     "sha256": "1fa0840cd7756c8c7dc89ef93c656f56e90cd903beb91e8cc9975bf1d12c6be9",
+     "size": 517225,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part030.bin",
+     "sha256": "5080fcd6bb6604533945ba81eb733ca2fcc9205c9ee3929b38358ccc0aa87394",
+     "size": 517915,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part031.bin",
+     "sha256": "b69933cb7dcf27ae7f5a60176174eef8c19cfcee2c63e6c57bf0a75ea4cd19c2",
+     "size": 514080,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part032.bin",
+     "sha256": "5237bb5e6cb782cfeda239ddae652330b9cd4b347c526e7f03c5999cab4e6aa4",
+     "size": 511303,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part033.bin",
+     "sha256": "d8c2ac1d7324cf8fd48dfb49a830c25ee70e9cb2d48c3850b5e21630cd423035",
+     "size": 512108,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part034.bin",
+     "sha256": "760b717bc93fe854c410386e478ea758c4de2f68951618076369f0ff75797dc7",
+     "size": 511675,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part035.bin",
+     "sha256": "3ebfcbf5bfc5758193064bded9b7fd7a4f7692d2981477da5b4d83cfda7b57c4",
+     "size": 511284,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part036.bin",
+     "sha256": "98b14fc6be55647899195845d133911e7aeeb245c2406168c7aab0e9605f05f6",
+     "size": 514766,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part037.bin",
+     "sha256": "fc21f95d5121dd573720dcd9eff629e7ad18754aeae4c4ee5dd2e93da9d9926f",
+     "size": 516932,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part038.bin",
+     "sha256": "49fb3da86f5e3bf24b5c717274c7a3c898842d83761f230e13df6e7ea1d2a65a",
+     "size": 516328,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part039.bin",
+     "sha256": "263363adeddd523ba6b85bffb1f65f96ff074aa02e3cf159964ea3046a4d2048",
+     "size": 517036,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part040.bin",
+     "sha256": "f548bb5cb6eaf2337a55c55799a86fef11b2dcc7e1600df208ca97947725e606",
+     "size": 517136,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part041.bin",
+     "sha256": "74bae5bc4fb9935707dcca7bde6b47425b10c30647d71dcddf5753040ef0da91",
+     "size": 516978,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part042.bin",
+     "sha256": "6a21781dc8112cab5baaed6493795be48b2f3af84f9dc9e96c3fc5edb05a83d5",
+     "size": 517065,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part043.bin",
+     "sha256": "abd35c1f3a208992495d89cb5de222f9e91aa7ce45b622009bfe305208c62c14",
+     "size": 517468,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part044.bin",
+     "sha256": "6ef97d5dcc11ffa44b671eb7205545c0bcaa77cba09dec94064838a7938e7ebd",
+     "size": 514570,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part045.bin",
+     "sha256": "a9c07dbcd52bbbcebcfdb54bef4ae2eb74f1fd63291d36fbf3cfb5acf14e0c07",
+     "size": 512673,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part046.bin",
+     "sha256": "387427df1dc7afb6eec5217e83b1dc6f219edcc54ce707b0b0252cb41f860c43",
+     "size": 513550,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part047.bin",
+     "sha256": "172a497ec34a6fb061a1354c3a232e479824429210ce5b8393c61c25b874e054",
+     "size": 512842,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part048.bin",
+     "sha256": "21554dd4291c6f6542de30bf411ff38d88ec3b2ca933dcf65c84d701870955d6",
+     "size": 228030,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part049.bin",
+     "sha256": "5138c3fb504f50e0919e76ac67f88444de76c3a0aedd788029149ce7e317be22",
+     "size": 84526,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part050.bin",
+     "sha256": "19f62b220719f9d5b4e66c09e7e80c2cba80228b31da107d1dfad0eaa7706ae1",
+     "size": 206708,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig1-233bc3a84c01f8a6.part051.bin",
+     "sha256": "0445c426f6175634010e0eaa21b6142a5fd77a64ed8345b4330a6df8cb6c6681",
+     "size": 113031,
      "codec": "gzip-chunk"
     }
    ]
   },
   {
-   "id": "wfix",
-   "sha256": "3781a3f2bdd6e0cfa9849bdf864875a65fef5af596af9496db9750d02b392831",
-   "size": 3247228,
+   "id": "wbig2",
+   "sha256": "d118289ad8fa0a077c952fc5d4b451d090742ed4a8b8818b79ceb0a81cc00581",
+   "size": 30376900,
    "parts": [
     {
-     "path": "packs/wfix-3781a3f2bdd6e0cf.part000.bin",
-     "sha256": "64c1348c469d5b1cd072b092e5a1309bc8af911d09e0178d091643f0a159a714",
-     "size": 518830,
+     "path": "packs/wbig2-d118289ad8fa0a07.part000.bin",
+     "sha256": "962575842f547ae0080ff3b5505e3b8120a7d9a5e424d5b418d48b440afe2eb8",
+     "size": 513454,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/wfix-3781a3f2bdd6e0cf.part001.bin",
-     "sha256": "649d96808304699e1f4037275629c0bb10247ab58f64f178d1f330d5e3dedcbe",
-     "size": 520313,
+     "path": "packs/wbig2-d118289ad8fa0a07.part001.bin",
+     "sha256": "3cfee9c4f4347d20f10952fae52a88a3a445bf33eae4d05f3df9d12325e0551e",
+     "size": 515221,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/wfix-3781a3f2bdd6e0cf.part002.bin",
-     "sha256": "66a950dc88e1dc783f9af084a510cd7e2c2b52328a3a0c2a02d1bba38445c2c8",
-     "size": 518216,
+     "path": "packs/wbig2-d118289ad8fa0a07.part002.bin",
+     "sha256": "f6f9a5e09f3311cb90f11ae57809a86716f4ac07d05252fd718d1de688fcd50d",
+     "size": 517113,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/wfix-3781a3f2bdd6e0cf.part003.bin",
-     "sha256": "1ee8bb397fd9ada46d57dc6d70159191c864f1ef6f58c0af1afd76d25f1096e4",
-     "size": 518702,
+     "path": "packs/wbig2-d118289ad8fa0a07.part003.bin",
+     "sha256": "1ae4c8cd28b30ed2d79cdc22a2462b47e74348f49d0d2709520985675d635695",
+     "size": 516766,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/wfix-3781a3f2bdd6e0cf.part004.bin",
-     "sha256": "b13ad3ea752ce09ae4243792e958d369f10a8ca481812c859794780975921fa5",
-     "size": 519407,
+     "path": "packs/wbig2-d118289ad8fa0a07.part004.bin",
+     "sha256": "184e4bbef21e7adf20732d409194d068b57e9bfded4a8e4ec859e9c9ba359652",
+     "size": 516957,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/wfix-3781a3f2bdd6e0cf.part005.bin",
-     "sha256": "9a1901f822778a01b45dfa8c6ef9611b9af755ae53b2be3d61aa51f8a18acf38",
-     "size": 467552,
+     "path": "packs/wbig2-d118289ad8fa0a07.part005.bin",
+     "sha256": "95383d7c8ab387312c1482a0946b10c91fe60cb2aff0dd5eaf4bcc0a226395f0",
+     "size": 517265,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/wfix-3781a3f2bdd6e0cf.part006.bin",
-     "sha256": "1d0dff84a095127cc55454def1a88aedf7428d0608f58be7fac6a19f9d4dbdb8",
-     "size": 33226,
+     "path": "packs/wbig2-d118289ad8fa0a07.part006.bin",
+     "sha256": "d9f4dd821448ec4dab62e9542ae8611a778b6b8982351fcd2aaee74f1fb8db56",
+     "size": 516979,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part007.bin",
+     "sha256": "8fa719f6f3fd5348a0ae163f93de59e1e76d98c28378da53f86b2e871f767ef9",
+     "size": 517322,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part008.bin",
+     "sha256": "c20f091615c47660c319a727c94a9fd089d9a86e2bf269376d9dc13b5d604c6c",
+     "size": 517132,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part009.bin",
+     "sha256": "3f9fb49a1985551b9ec4a8d038cadceb3e31b9fc3c78416ff4d73e1ca2e2e89b",
+     "size": 517521,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part010.bin",
+     "sha256": "04f7f11fd578d3da7f0e409c938d81b89f35f248ba925318a6dba8e40f5a0a71",
+     "size": 516638,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part011.bin",
+     "sha256": "f93985ea62c82294894d8a96f20811de60e467d6a1bb7b20082f007d588971a3",
+     "size": 517393,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part012.bin",
+     "sha256": "21ee7dc42604e7ae865085261c4b56fd9013abcf02526a9b607959182480587b",
+     "size": 517185,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part013.bin",
+     "sha256": "2b6efa78dc0a065065b3e820dc9b59b54b1c7e10d8ff2a7d7fa551fa92fdaccb",
+     "size": 516329,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part014.bin",
+     "sha256": "b5583c6907a228953fddedd037ecd19d35a1758f74029d373fb641c550d9fc4d",
+     "size": 516951,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part015.bin",
+     "sha256": "a8712bac1bfaba97291cde6d17d197374eb9397cb429ffbd6181cd90b310fe28",
+     "size": 516715,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part016.bin",
+     "sha256": "8773235fbe0f27bcac976b496d37ed9702ab747ff4b6a8134b803ff77929ce4e",
+     "size": 517403,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part017.bin",
+     "sha256": "05703467e25d23bbbda933bf1b0c025fc08fef8739bc91e5694286ef903d31b5",
+     "size": 516660,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part018.bin",
+     "sha256": "1eeceb4fea41892c43707e410719b012a3a6df39f613cbdbdd6cf1e755cc7848",
+     "size": 517326,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part019.bin",
+     "sha256": "23d18e5707f00fc7ea149dd51c56a7d5951bbc5c949e9f6534c7e3b97ff581ac",
+     "size": 517230,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part020.bin",
+     "sha256": "a6d371acd6560bf367f52a91563e21f1823057874d814f669cd2ed37f5b06649",
+     "size": 517324,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part021.bin",
+     "sha256": "f1f44af54e569b43d6de9f2587bc5b58b4cec89168845ced98c748217b88841b",
+     "size": 516888,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part022.bin",
+     "sha256": "431765a515a9f9a7bf5cc035048bc939a4d5d81eb32405421483fb9e0b6d1f56",
+     "size": 516290,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part023.bin",
+     "sha256": "a44d3ca215e8292b7bc2c5e2c936a8f04f2d1aa605f2cfb5339ab6e8fe14fa0f",
+     "size": 518120,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part024.bin",
+     "sha256": "04cbb7e4c10b29fed4a701a8057288197c2734c1e58667e3078caef0ba32982a",
+     "size": 517710,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part025.bin",
+     "sha256": "94846041a0fbd14be148df3c38db0a4e471eeaf596b5ed6223d78d2bcc56b430",
+     "size": 513288,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part026.bin",
+     "sha256": "1e557b9d2f41fc4b7adb1fb9212794f7f021813ed320b062be008d1e6b44b4ae",
+     "size": 513134,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part027.bin",
+     "sha256": "7975358478dab132ecf8ae563d072841e560f12b016e9b5923bf2bd1a09c6de8",
+     "size": 512831,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part028.bin",
+     "sha256": "e3733244f5533892c897763c9c247d98435d7fc87ef35095583b5c6eab7df12a",
+     "size": 514371,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part029.bin",
+     "sha256": "e740b8aadb40d3faafde69e6a2beb3ce9765b516b2a09e94ab9ed8ae89e8c587",
+     "size": 511824,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part030.bin",
+     "sha256": "c5f012634ce8ef6e2cb6fc26f6c8d8a2962915ff6fa743952b2b260eaaad44bf",
+     "size": 515249,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part031.bin",
+     "sha256": "4ea04b487cc361eba241433497a67fe19519bfe12db877b59ed5f9a5bd129562",
+     "size": 518426,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part032.bin",
+     "sha256": "6d6fd8e8bc79a3e956a31f581eb8a14c7da4a4f043a72dddca2d5587b18496c4",
+     "size": 516816,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part033.bin",
+     "sha256": "0e419f2c05febd8c56402db40b7600351fcf50e12ee379a8de9a47e962ac8523",
+     "size": 517067,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part034.bin",
+     "sha256": "30386d41b7428efe710ce5c5791481c0e7ecb054088a8074bd5425bb5182d0ab",
+     "size": 518192,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part035.bin",
+     "sha256": "8acc1567923b573c9b48022999c6dc72de1e84ff4b0334d95c2234d6fc6f8f2f",
+     "size": 515098,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part036.bin",
+     "sha256": "8c0e0bcfd4772237c46a766e07f2112f0d23043fa23fb420635f65b1c91a8d8e",
+     "size": 521231,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part037.bin",
+     "sha256": "a2f4c3a3af1863182956ada78de6846d2859ff2b16905119055751df55fa9a53",
+     "size": 520897,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part038.bin",
+     "sha256": "15dcb51254ac6d3ac422a0cb3d0581b13843e709829af7fc874e95a386cb8149",
+     "size": 519390,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part039.bin",
+     "sha256": "381b1a4e279ef292b1ea09c7255cba5217bd7e7fc73de2805051211bac6f3a79",
+     "size": 516783,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part040.bin",
+     "sha256": "b84024b4e0575ad7ee8ff3aeabdb960f4adc0789ebeeda7d0e4a6bd9a2bcf5d0",
+     "size": 515319,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part041.bin",
+     "sha256": "ac0051faf527b38f36700c7e139a4504b479af0495601f61352e484581689ef4",
+     "size": 517435,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part042.bin",
+     "sha256": "ef099a0c0e131e32024140228ef8570021f394549427510c4c960495b8bbea6b",
+     "size": 517825,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part043.bin",
+     "sha256": "2848b9e4da1c2eb6c4a63c9af95a624eeccb8625366966705b40bba33a2db4a6",
+     "size": 516562,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part044.bin",
+     "sha256": "e4a8696347be82a27fc73902ebbf72c391ab81b22a00b002f770b7cb13b6773e",
+     "size": 521503,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part045.bin",
+     "sha256": "a981e50772f9c9e531dfec3440d5c34099fcc4afc42c301d9176c2657c7ff96b",
+     "size": 521136,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part046.bin",
+     "sha256": "d768835ad86ece40cd5262979a9822b193b2d9eef0b58ee868c24e6304805ff5",
+     "size": 520130,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part047.bin",
+     "sha256": "14fe150c370add371e3d281061ae8763a2bfed1302e5e253a412d8a245d6283f",
+     "size": 520456,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part048.bin",
+     "sha256": "4a7b913424e8e25872fcb04c54bcc9a5e5c4085d65de9f86ce2ab8c00cd16787",
+     "size": 519734,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part049.bin",
+     "sha256": "d9690bf9cc4e2759d76362b2691876fd5128dfc3ebd21ca378cc1847dd267a57",
+     "size": 520758,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part050.bin",
+     "sha256": "9181d99504031cda7180d45fd86f02df02cddfc1c7a3ec70ca6afd307aa627c3",
+     "size": 519954,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part051.bin",
+     "sha256": "9cb829c2df9241624bb64f41c675f7e4fd4fb797555e11563d284466a8af7fd5",
+     "size": 520868,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part052.bin",
+     "sha256": "413305b824cf8de135ad0f09d6a28d7deacc4b67ca864ca44ac9f961edeeba68",
+     "size": 514746,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part053.bin",
+     "sha256": "b41746361992fcec1dd7b857cd411e827fc529d048f7e212c0e25e1fe1977434",
+     "size": 520026,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part054.bin",
+     "sha256": "f860aa6118ac7c66f4bff84253f0e7bb84bb9bd962caf220d0ab3c9089957efb",
+     "size": 303471,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part055.bin",
+     "sha256": "44923a7401955c33ee2cc7d2cab3733392f0ed6ab726d43852334f54143527c3",
+     "size": 85695,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part056.bin",
+     "sha256": "5f7142cc59aba6af5092b2b54cf4809549875e60b372d09f1f5b1fdd6026e42f",
+     "size": 189851,
+     "codec": "gzip-chunk"
+    },
+    {
+     "path": "packs/wbig2-d118289ad8fa0a07.part057.bin",
+     "sha256": "149d7bd3f6dd2153b48ce441571829caad2f13c36882a103deab3aeb7bb27ee7",
+     "size": 144191,
      "codec": "gzip-chunk"
     }
    ]
   },
   {
    "id": "core",
-   "sha256": "c054cecd0546c282ffabce2ab451c102a5165dafeb5670772fd6c94241a7aa5e",
-   "size": 19979152,
+   "sha256": "33cc399698e30b09090850b19900d548fa76c48596ab33776fe316a361182e88",
+   "size": 19980368,
    "parts": [
     {
-     "path": "packs/core-c054cecd0546c282.part000.bin",
-     "sha256": "8bbcb3940ec2407202f3498711750cfce310ec3b08f7408569b9b0a400ad8942",
-     "size": 515848,
+     "path": "packs/core-33cc399698e30b09.part000.bin",
+     "sha256": "56fd892d3cf7be19436b5a967c1fb287361c042b5bb4771f3dd7894eb081bfbc",
+     "size": 515849,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part001.bin",
+     "path": "packs/core-33cc399698e30b09.part001.bin",
      "sha256": "abb1c807c58cfd2e9e32d4146f4bad10da12b2cc3047934c7628d99cd7a1740f",
      "size": 521864,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part002.bin",
+     "path": "packs/core-33cc399698e30b09.part002.bin",
      "sha256": "ecab6ae88556d7b0504a6059e66a180df3b528c97ff7b17fc5bece828d498ded",
      "size": 522357,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part003.bin",
+     "path": "packs/core-33cc399698e30b09.part003.bin",
      "sha256": "5d5dc7a8a1d2f7eef8e16349423141788d2e9048d8804bf6273c5fc32882fd0d",
      "size": 523268,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part004.bin",
+     "path": "packs/core-33cc399698e30b09.part004.bin",
      "sha256": "af77333623c9fce746b4eab801e62c9289f1c0d3ea3cf704f8e439abe295bad2",
      "size": 521492,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part005.bin",
+     "path": "packs/core-33cc399698e30b09.part005.bin",
      "sha256": "0059b29dc8b79521164db8f77db78190d1d1dd4e06ae28ea70e9f45393c04151",
      "size": 518233,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part006.bin",
+     "path": "packs/core-33cc399698e30b09.part006.bin",
      "sha256": "49b2943eeb3303cb11e95a353fbd7dafa662c0ebcadd2bd8e92ed7f029f25a03",
      "size": 518178,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part007.bin",
+     "path": "packs/core-33cc399698e30b09.part007.bin",
      "sha256": "63b77117df21919f6b01d2b17fa13f71514c756541d909c53536677ed865e033",
      "size": 517700,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part008.bin",
+     "path": "packs/core-33cc399698e30b09.part008.bin",
      "sha256": "6ee9d3e41cbb0d723aa12ef4a74cdfbf05ac885cb043117f1fd3a102b041d100",
      "size": 517809,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part009.bin",
+     "path": "packs/core-33cc399698e30b09.part009.bin",
      "sha256": "882a579ae464546b5c76ad4385a387ea9a3bc8dbf7493abd82e77890983474e9",
      "size": 519011,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part010.bin",
+     "path": "packs/core-33cc399698e30b09.part010.bin",
      "sha256": "37ebe89b2b8ef90bbf9563fe6c4c4a348743f0ed90761d7ed784b32aa0e4a489",
      "size": 518408,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part011.bin",
+     "path": "packs/core-33cc399698e30b09.part011.bin",
      "sha256": "3296eec86e24bdf2b764f0d1d68acb04711bb53dbaded0dfa9db38981905f4e3",
      "size": 516849,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part012.bin",
+     "path": "packs/core-33cc399698e30b09.part012.bin",
      "sha256": "8a32d1c5e932e91ca253d8d866cc0f02f677efdcaa333a82c646a30a1c702fdb",
      "size": 517000,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part013.bin",
+     "path": "packs/core-33cc399698e30b09.part013.bin",
      "sha256": "a6ddcc67de82d6ed92f5cb1c70679b727eaf70debd2c29584e919d7c10d214d2",
      "size": 518623,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part014.bin",
+     "path": "packs/core-33cc399698e30b09.part014.bin",
      "sha256": "dc5bc3f664a35ce5f1d3918a3ffff110d598a43a01a702e4977d642dbb1341cf",
      "size": 517644,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part015.bin",
+     "path": "packs/core-33cc399698e30b09.part015.bin",
      "sha256": "85509abea16689c9871e84e5b3ea40be2a1cd253b5cd5fc788ecb48fd1139055",
      "size": 518498,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part016.bin",
+     "path": "packs/core-33cc399698e30b09.part016.bin",
      "sha256": "6d3bf73bde88fe69e86a47b3b68003df8bcffca403b05247085912411a5924e0",
      "size": 519255,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part017.bin",
+     "path": "packs/core-33cc399698e30b09.part017.bin",
      "sha256": "516bb0b030a7e97986417e871e517ba4ce2da8b3520aa3e1aab4fe0126fb79bc",
      "size": 517536,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part018.bin",
+     "path": "packs/core-33cc399698e30b09.part018.bin",
      "sha256": "fc763451e9c2d5c4785d4aed0a705e60834ca49a924002144a5b0c3869e3f600",
      "size": 517467,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part019.bin",
+     "path": "packs/core-33cc399698e30b09.part019.bin",
      "sha256": "6105de7ee8f5db1d46d877670f9958fbcc3c59b7bafa15ecfda0befabfd5fb5c",
      "size": 516376,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part020.bin",
+     "path": "packs/core-33cc399698e30b09.part020.bin",
      "sha256": "08ae1f4a19d28679b55dbd015b50f55b98a93150ca7e46000adcc4e01db65c0f",
      "size": 516174,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part021.bin",
+     "path": "packs/core-33cc399698e30b09.part021.bin",
      "sha256": "fb567ec8faf3c52b8030cb773157644971df4b204533b620861ee9d6cb60b2d1",
      "size": 521773,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part022.bin",
+     "path": "packs/core-33cc399698e30b09.part022.bin",
      "sha256": "051f9588b06bf0cd462da6ec2a132ee13bda108838554edba6b806c8b9b326dc",
      "size": 521285,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part023.bin",
+     "path": "packs/core-33cc399698e30b09.part023.bin",
      "sha256": "ef902d3d0abc0c303b6f6da0a6fe3a58acc919d591313f6b1e5f27cb90cce2f7",
      "size": 519104,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part024.bin",
+     "path": "packs/core-33cc399698e30b09.part024.bin",
      "sha256": "3576c03a9083204b61f7ac5b832ece54b28b666cba258311b98da9608628c49f",
      "size": 523084,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part025.bin",
+     "path": "packs/core-33cc399698e30b09.part025.bin",
      "sha256": "6a4f0b9fe9485c37e24a2de8624746400f1e4505912e36248cab5a9848d2ccd1",
      "size": 522867,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part026.bin",
+     "path": "packs/core-33cc399698e30b09.part026.bin",
      "sha256": "18150151c824a9b8f5075c2eb25053720007efa82ef69513a1772b5f7a62130d",
      "size": 518796,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part027.bin",
+     "path": "packs/core-33cc399698e30b09.part027.bin",
      "sha256": "e88322cde7179c9d1bcfcb59586a0c446230c09ec5abe96d942e6749d8fb6d1e",
      "size": 517218,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part028.bin",
+     "path": "packs/core-33cc399698e30b09.part028.bin",
      "sha256": "001a546339c121211f17baf0303c619c5c40b0230f5ae024ed9f40bdedf06367",
      "size": 524255,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part029.bin",
+     "path": "packs/core-33cc399698e30b09.part029.bin",
      "sha256": "5b731d89b354c4fa8000366856e1261050f0cb672bc2b2eb66adaca5283d1960",
      "size": 524408,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part030.bin",
+     "path": "packs/core-33cc399698e30b09.part030.bin",
      "sha256": "ecaceef953d3f69f4df676a394ae19846b603fc09bdaaad8753692da2b69d47b",
      "size": 524256,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part031.bin",
+     "path": "packs/core-33cc399698e30b09.part031.bin",
      "sha256": "9787fd1f8d08ba3b497f1bc24854f80d455e4d4431dde8f938145282910b8af5",
      "size": 524432,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part032.bin",
+     "path": "packs/core-33cc399698e30b09.part032.bin",
      "sha256": "3f0e8b0450532359bfa2df42b550df056e1190b185b6dd0d083f47211eef797c",
      "size": 524466,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part033.bin",
+     "path": "packs/core-33cc399698e30b09.part033.bin",
      "sha256": "5f4376b6c18d2b5a0dccf5bcf1350c2c629c1e6d7e9756d29e9fdca86fb6868c",
      "size": 524206,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part034.bin",
+     "path": "packs/core-33cc399698e30b09.part034.bin",
      "sha256": "2f6d27e9c70202ec4e8597aeb6491482aabf11e1a12f1403d1dd925f52e25563",
      "size": 415179,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part035.bin",
+     "path": "packs/core-33cc399698e30b09.part035.bin",
      "sha256": "4709ff00e8bab4223c0fab304d47eba9768bb1f6340c9d66381ed85ed3d39f17",
      "size": 95793,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part036.bin",
-     "sha256": "a30146c36279222e584290c108c0387c6d9726664e038a7891f858e239da66ae",
-     "size": 254677,
+     "path": "packs/core-33cc399698e30b09.part036.bin",
+     "sha256": "6a1823865756cf54ebddb2156d656500ebec4beaf7eef47dbc91a4759561280a",
+     "size": 254674,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part037.bin",
-     "sha256": "cc4ed7e058701f802fb4b2592bc4baa11af961e30df162b7feea9b23e663df89",
-     "size": 443185,
+     "path": "packs/core-33cc399698e30b09.part037.bin",
+     "sha256": "faf1b7fa83fad5cca06db300ca4f7858af00094db142734f7e959d81fd826fac",
+     "size": 443955,
      "codec": "gzip-chunk"
     },
     {
-     "path": "packs/core-c054cecd0546c282.part038.bin",
-     "sha256": "8c4c8d8eb04c6d9f3ad11c30d0949ed4a2d631ec96bf9fbfa1e731e3d0c6dd44",
-     "size": 16853,
+     "path": "packs/core-33cc399698e30b09.part038.bin",
+     "sha256": "ea795904f1d0d47d902197ad9b297457a7d61135e5e15f802687a245d3b720d6",
+     "size": 17169,
      "codec": "gzip-chunk"
     }
    ]
